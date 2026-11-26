@@ -6,12 +6,12 @@
 #include <HTTPClient.h>
 #include <WiFiClientSecure.h> // <-- NOVO: Para conexões HTTPS
 
-const char* ssid = "Diolinda Magrin";
-const char* password = "di0linda";
+const char* ssid = "seu acesso ao wi -fi ";
+const char* password = "senha do wi -fi ";
 
 // --- CREDENCIAIS DO TELEGRAM (NOVO) ---
-const char* BOT_TOKEN = "8931605617:AAEws62k0jdGIOJ6O0qU1VuP0CBd9tjfaG4";
-const char* CHAT_ID = "475042010";
+const char* BOT_TOKEN = "seu bot";
+const char* CHAT_ID = "seu id";
 
 // --- VARIÁVEL DE CONTROLE DE ALERTA (NOVO) ---
 // false = está normal (pode alertar se sair da faixa)
